@@ -1,4 +1,5 @@
 # Best Practices for Computer Science Students Pursuing Backend Engineering Careers
+#### By Yurii Onofriichuk
 
 ## Table of Contents
 - [Purpose](#purpose)
@@ -30,18 +31,19 @@ Soft skills matter because backend engineers rarely work alone. Teams rely on co
 - Build collaboration skills by using GitHub for group projects, pull requests, code reviews, and issue tracking. GitHub Skills also provides interactive lessons for learning Git and GitHub collaboration workflows. 
 
 ### Learning Hard Skills[^4]
+
+![Graph](LearnToCode.png)
+**Figure 1[^5]** - Regardless of what engineers are studying, developers consistently rely on core learning methods.
+
 Hard Skills matter because backend engineering depends heavily on undertanding code, networks, operating systems. Experience with these topics requires less training from the employer.
 
-- Focus on understanding the core concepts and the why behind the tools, frameworks, and practices that you use, rather than learning them at a surface depth level. Free back end courses offered by freeCodeCamp offer good practice.
+- Focus on understanding the core concepts and the why behind the tools, frameworks, and practices that you use, rather than learning them at a surface depth level. Free back end courses offered by freeCodeCamp offer good practice.[^7] [^6]
 
 - Build a strong foundation in computer networking by learning the difference between how TCP and UDP protocols work, how DNS works, and the difference between HTTP and HTTPS.
 
-- Master CPU, RAM, storage, and operating systems as they are core concepts of servers. Mastery in all of them allows you to better understand how servers operate and concpets such as virtualization, containters, and cloud computing.
+- Master CPU, RAM, storage, and operating systems as they are core concepts of servers. Mastery in all of them allows you to better understand how servers operate and concpets such as virtualization, containters, and cloud computing. 
 
 ---
-
-![Graph](LearnToCode.png)
-**Figure 1[^5]** - Regardless of what engineers are studying, developers consistently rely on core learning methods. 
 
 ## Building Practical Coding Experience[^1]
 Building practical coding experience is important since this experience fills in the holes between knowing concepts to being able to apply them in real-world situations. Experience is not gained in the clasroom, rather it is gained through working on projects and collaborating with others. Experiecne is critical for building trust and credibility with clients and collegues
@@ -55,9 +57,9 @@ Building practical coding experience is important since this experience fills in
 ## Contributing to Open-Source Projects[^7]
 As mentioned in the last section, contributions to Projects on platforms like GitHub provides experience that closely resembles real world experience. Open source projects are the best place to start building skills as they provide community-driven development, allowing contributors to build, review, and collaborat over code. In addition, these skills are a good way to show concrete skills to employers. 
 
-- Start with begginer friendly projects marked with lables such as "good first issue" to build familiarty with the platform, community, and the development process. 
+- Start with begginer friendly projects marked with lables such as "good first issue" to build familiarty with the platform, community, and the development process. [^8]
 
-- Carefully read documentation and contribution guidelines to understand how to push code, resolve issues, and be up to project standarts. 
+- Carefully read documentation and contribution guidelines to understand how to push code, resolve issues, and be up to project standarts. [^8]
 
 ## Attending Events and Coding Workshops[^6]
 Attending coding events is valuable as it exposes developers to proffesional networks and connections that are hard to obtain through independent learning. These events let developers to learn from proffesionals and gain experience that goes beyond couursework. Networking helps lead to mentoship and even career opportunities
@@ -76,6 +78,10 @@ Attending coding events is valuable as it exposes developers to proffesional net
 
 [^5]: “Developers | 2025 Stack Overflow Developer Survey,” Stackoverflow.co, 2025. https://survey.stackoverflow.co/2025/developers#education-experience-learn-code-18-24-years-old (accessed Apr. 16, 2026).
 
-[^6]: freeCodeCamp, “Why conferences and meet-ups are important for developers,” freeCodeCamp.org, Mar. 29, 2019. https://www.freecodecamp.org/news/why-conferences-and-meet-ups-are-important-for-developers-47806552faa8/ (accessed Apr. 16, 2026).
+[^6]: A. Gomilko, “CSS 301 Informational Interview ,” May 05, 2026.
+‌
+[^7]: freeCodeCamp, “Why conferences and meet-ups are important for developers,” freeCodeCamp.org, Mar. 29, 2019. https://www.freecodecamp.org/news/why-conferences-and-meet-ups-are-important-for-developers-47806552faa8/ (accessed Apr. 16, 2026).
 
-[^7]: “How to Contribute to Open Source,” Open Source Guides. https://opensource.guide/how-to-contribute/ (accessed Apr. 16, 2026).
+[^8]: “How to Contribute to Open Source,” Open Source Guides. https://opensource.guide/how-to-contribute/ (accessed Apr. 16, 2026).
+
+Word Count: 635
